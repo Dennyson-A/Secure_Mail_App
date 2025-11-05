@@ -47,7 +47,7 @@ from .serializers import MessageSerializer
 class SendMessage(APIView):
     permission_classes = [IsAuthenticated]  # Ensure the user is authenticated
 
-    def post(self, request):
+    def post(self, request): 
         # Make a mutable copy of the request data
         data = request.data.copy()
 
